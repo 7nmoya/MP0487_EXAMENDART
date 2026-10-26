@@ -1,4 +1,5 @@
 # AirlineFlow - Airline Management System
+<img width="511" height="278" alt="image" src="https://github.com/user-attachments/assets/2f55eac4-4f27-477a-940d-70df9968486e" />
 
 A command-line airline management application built with Dart. This application demonstrates interactive CLI development, collection management, flight/booking operations, and test-driven development practices for the airline industry.
 
