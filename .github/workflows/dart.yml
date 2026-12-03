@@ -16,13 +16,13 @@ jobs:
       - uses: dart-lang/setup-dart@v1
 
       - name: Install dependencies
-        working-directory: shop
+        working-directory: airlines
         run: dart pub get
 
       - name: Analyze project source
-        working-directory: shop
+        working-directory: airlines
         run: dart analyze
 
       - name: Run tests
-        working-directory: shop
+        working-directory: airlines
         run: dart test
